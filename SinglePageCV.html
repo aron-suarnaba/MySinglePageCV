@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=8">
+    <meta name="description" content="A single page of my CV">
+    <title>My Single Page CV</title>
+    <meta property="og:title" content="My Single Page CV">
+    <meta property="og:type" content="article">
+    <meta property="og:description" content="A single page of my CV">
+    <meta property="og:site_name" content="My Single Page CV">
+    <link rel="icon" href="https://img.icons8.com/?size=100&id=39823&format=png&color=000000" type="image/png">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            padding: 3rem;
+        }
+
+        .divider {
+            display: inline-block;
+            width: 70%;
+        }
+
+        .head {
+            margin: 2rem 0rem;
+        }
+
+        .titles {
+            margin: 1rem 0px .5rem;
+            color: green;
+        }
+
+        ul {
+            list-style: none inside;
+            margin: 1.5rem 0px;
+            line-height: 1.4rem;
+        }
+
+        .subtitle {
+            color: blue;
+            font-size: 16px;
+        }
+
+        ol {
+            list-style: disc inside;
+            line-height: 1.6rem;
+        }
+        .socLinks{
+            text-decoration: none;
+            color: black;
+        }
+        .socLinks:hover{
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <hr class="divider">
+        <main class="head">
+            <h1>Tony Stark</h1>
+            <p class="titles">Full Stack Developer & Cybersecurity Specialist</p>
+            <ul>
+                <li>10880 Malibu Point,</li>
+                <li> Malibu, California, USA</li>
+                <li>0927-676-9100</li>
+                <li>tony.stark@gmail.com</li>
+            </ul>
+
+            <section id="skills">
+                <p class="titles">Skills</p>
+                <p>HTML5, CSS3, Javascript, React, Vue, Bootstrap, Tailwind, Laravel, Git Version Control, Python, C, C#
+                </p>
+
+            </section>
+
+            <section id="education">
+                <ul>
+                    <li>
+                        <p class="titles">Education</p>
+                    </li>
+                    <li>
+                        <p class="subtitle">Massachusetts Institute of Technology (MIT) - Bachelor of Science in
+                            Computer Science</p>
+                    </li>
+                    <li>2020-2025</li>
+                    <li>Planning, Designing, Developing, Improving and Offering Software Solutions.</li>
+                </ul>
+            </section>
+
+            <section id="experience">
+                <ul>
+                    <li>
+                        <p class="titles">Experience</p>
+                    </li>
+                    <li>
+                        <ul>
+                            <li>
+                                <p class="subtitle">HammerTech Company</p>
+                            </li>
+                            <li>2025-2026</li>
+
+                            <li style="margin-top: 3px;">
+                                <ol>
+                                    <li>Develop an algorithm for accurate and faster object detection for weapon system
+                                    </li>
+                                    <li>Automate 30% of manual work of company</li>
+                                    <li>Create a systematic and comprehensive security guidelines, policies and
+                                        procedures.</li>
+                                </ol>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <ul>
+                            <li>
+                                <p class="subtitle">Stark Industry</p>
+                            </li>
+                            <li>2026-2027</li>
+
+                            <li style="margin-top: 3px;">
+                                <ol>
+                                    <li>Create an Artificial Intelligence with incomparable performance</li>
+                                    <li>Build a Unified Software accross the business sites</li>
+                                    <li>Maintain Network Infastryctyre</li>
+                                </ol>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="contact">
+                <p class="titles">Accross the Internet</p>
+                <a href="#" class="socLinks">My Github</a>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
